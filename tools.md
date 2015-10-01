@@ -2,6 +2,9 @@
 
 ## Software
 
+### Node.js to Arduino
+
+* FIRMATA: http://firmata.org/wiki/Main_Page
 * FIRMATA Protocol - Make your Arduino listen to Node.JS JavaScript: http://www.openchapters.com/chapter_4.html
 
 ## Electronics
