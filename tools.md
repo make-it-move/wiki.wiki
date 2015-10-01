@@ -1,5 +1,9 @@
 # Tools
 
+## Software
+
+* FIRMATA Protocol - Make your Arduino listen to Node.JS JavaScript: http://www.openchapters.com/chapter_4.html
+
 ## Electronics
 
 * https://123d.circuits.io/ - Simulator for circuits and also partly arduino
