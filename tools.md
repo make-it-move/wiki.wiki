@@ -18,3 +18,6 @@
 * https://www.youtube.com/watch?v=gfG5QLz2_UQ (FreeCAD simulation)
 * http://www.ar-cad.com/ Free CAD with motion Simulation
 
+## IoT - Connected devices
+
+* Video from Spark: https://fast.wistia.net/embed/iframe/88mo9uj5j3?popover=true
