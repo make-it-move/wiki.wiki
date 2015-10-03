@@ -46,6 +46,8 @@ Also, the numbers on the makezine.com indicate, that starting in 2005 Arduino so
 
 * http://www.robotis.com/xe/dynamixel_en
 * https://nodna.de/
+* http://zoobotics.de/projekte/
+* http://tinkerbots.com/de/steuerung
 
 # Technology for high-level programming
 
